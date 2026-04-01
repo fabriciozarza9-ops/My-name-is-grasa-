@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Renacidos FC ⚽</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --azul-oscuro: #1b4965;
+            --dorado: #cf9f3e;
+            --rojo-milan: #bc002d;
+            --negro: #000000;
+            --blanco: #ffffff;
+            --fondo-gris: #0b1a24; /* Color de fondo general */
+            --transparente: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente más moderna */
+            margin: 0;
+            background-color: var(--fondo-gris);
+            color: var(--blanco);
+            line-height: 1.6;
+        }
+
+        header {
+            /* REEMPLAZA ESTE ENLACE DE EJEMPLO POR TU IMAGEN DE FONDO */
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), url('https://via.placeholder.com/1200x600/111111/FFFFFF?text=IMAGEN+FONDO') no-repeat center center;
+            background-size: cover;
+            color: var(--blanco);
+            padding: 4rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid var(--dorado);
+            position: relative;
+        }
+
+        .logo-club {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px solid var(--dorado);
+            box-shadow: 0 0 25px rgba(207, 159, 62, 0.5);
+            margin-bottom: 15px;
+            object-fit: cover; /* Asegura que la imagen no se deforme */
+            background-color: var(--negro); /* Fondo por si la imagen tarda en cargar */
+        }
+
+        .container { 
+            width: 90%; 
+            max-width: 800px; 
+            margin: 20px auto; 
+            padding: 10px; 
+        }
+
+        .card {
+            background: var(--transparente);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            border-left: 6px solid var(--dorado);
+            border: 1px solid rgba(255,255,255,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        h2 { 
+            color: var(--dorado); 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            display: flex; 
+            align-items: center; 
+            gap: 12px; 
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+
+        .btn-ws, .btn-maps {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 15px;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn-ws { 
+            background: #25d366; 
+            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.2);
+        }
+        .btn-ws:hover { background: #1ebe57; transform: scale(1.02); }
+
+        .btn-maps { 
+            background: #4285F4; 
+            box-shadow: 0 4px 10px rgba(66, 133, 244, 0.2);
+        }
+        .btn-maps:hover { background: #357ae8; transform: scale(1.02); }
+
+        .map-container {
+            width: 100%;
+            height: 350px;
+            margin-top: 20px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid var(--dorado);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        /* Estilo para que el iframe de Google ocupe todo el contenedor */
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: rgba(0,0,0,0.3); border-radius: 8px; overflow: hidden;}
+        th { background: var(--azul-oscuro); color: var(--dorado); padding: 15px; text-align: center; text-transform: uppercase; font-size: 0.9rem;}
+        td { padding: 15px; border-bottom: 1px solid rgba(255,255,255,0.05); text-align: center; }
+
+        .badge-free {
+            background: var(--rojo-milan);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            box-shadow: 0 0 15px rgba(188, 0, 45, 0.5);
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        footer { text-align: center; padding: 40px; font-size: 0.9rem; color: #777; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 30px;}
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://via.placeholder.com/150/000000/cf9f3e?text=ESCUDO" alt="Escudo Club Renacidos FC" class="logo-club">
+    <h1>CLUB RENACIDOS FC</h1>
+    <p><i class="fas fa-map-marker-alt"></i> Caaguazú, Paraguay</p>
+    <div class="badge-free">ENTRADA TOTALMENTE GRATIS ⚽</div>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2><i class="fas fa-location-arrow"></i> Cómo llegar</h2>
+        <p>Nuestra cancha está ubicada en el corazón de Caaguazú. Vení a alentarnos.</p>
+        <p><strong>Ubicación Plus:</strong> GXVQ+WW8, Caaguazú</p>
+        
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14436.19777991965!2d-56.0276643!3d-25.2356545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x945f3479632420a3%3A0xc3f60b64d360098d!2sCaaguaz%C3%BA%2C%20Paraguay!5e0!3m2!1ses!2spy!4v1709223344321!5m2!1ses!2spy" 
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+        <a href="https://maps.app.goo.gl/rY6A1N3tVn9Z6E6u9" class="btn-maps" target="_blank">
+            <i class="fas fa-map-marked-alt"></i> ABRIR UBICACIÓN GPS
+        </a>
+    </div>
+
+    <div class="card">
+        <h2><i class="fas fa-futbol"></i> Escuela de Fútbol</h2>
+        <p>Sumate a los entrenamientos del Renacidos FC.</p>
+        <p>📅 <strong>Horarios:</strong> Todos los días de 13:00 a 18:00 hs.</p>
+        <p>⚠️ <strong>Regla:</strong> Mínimo 10 años de edad.</p>
+        
+        <a href="https://wa.me/595984596034" class="btn-ws" target="_blank">
+            <i class="fab fa-whatsapp"></i> CONTACTAR AL WHATSAPP
+        </a>
+        <a href="https://chat.whatsapp.com/KxEnzdJLQU2EEGp2pBDSNL" style="color: #cf9f3e; text-decoration: none; display: block; text-align: center; margin-top: 15px; font-weight: bold; font-size: 1rem;">
+            <i class="fas fa-users"></i> Unirse al Grupo Oficial de Jugadores
+        </a>
+    </div>
+
+    <div class="card">
+        <h2><i class="fas fa-trophy"></i> Tabla de Posiciones 2026</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>POS</th>
+                    <th>EQUIPO</th>
+                    <th>PTS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="background: rgba(207, 159, 62, 0.1); color: var(--dorado); font-weight: bold;">
+                    <td>1</td>
+                    <td>RENACIDOS FC 🔥</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Rival 1</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Rival 2</td>
+                    <td>0</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<footer>
+    <p>Club Renacidos FC © 2026 - Caaguazú, Paraguay</p>
+    <p style="font-size: 0.8rem; margin-top: 10px;">Sitio web oficial</p>
+</footer>
+
+</body>
+              </html>
+              
